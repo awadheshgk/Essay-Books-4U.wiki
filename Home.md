@@ -10,4 +10,5 @@ When peoples voices clash, what is to be done? Mahatma Gandhi, in such a crisis,
 Bankim Chandra Chatterji's **[Vande Mataram](https://www.essaybooks4u.com/2020/03/top-23-national-symbols-of-india.html#National_Song_of_India)** awakened India from its age-long slumber. This anthem became the voice of the people. So also did the writings of Voltaire, Rousseau and other revolutionary thinkers of France, which resulted in the French Revolution. The novels of Dickness resulted in the abolition of many cruel and evil practices in England. That is why Chesterton has remarked that the rise of Dickens was like the rising of a mob.
 
 Author : Prabhakar Kumar
+
 Author Website : https://www.essaybooks4u.com/
